@@ -1,4 +1,5 @@
 package secondassigment;
+
 import java.util.Scanner;
 
 public class Q2 {
