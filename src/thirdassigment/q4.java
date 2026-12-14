@@ -10,3 +10,4 @@ public class q4 {
         System.out.println("the number of borrowed books in the first day is "+ borrowed[3] );
     }
 }
+// if there is any feedback plz let me know
