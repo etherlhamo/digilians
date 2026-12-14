@@ -1,4 +1,4 @@
-package secondassigment;/* hello eng abd alrahmn all code written by hand plz if you have
+package sedondassigment;/* hello eng abd alrahmn all code written by hand plz if you have
 any comments or tips related to syntax logic or the approach plz feel free to share
 * */
 import java.util.Scanner;

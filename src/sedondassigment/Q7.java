@@ -1,4 +1,4 @@
-package secondassigment;
+package sedondassigment;
 
 import java.util.Scanner;
 
@@ -16,5 +16,6 @@ public class Q7 {
         } else {
             System.out.println("the number is zero");
         }
+       // input.close();//
     }
 }

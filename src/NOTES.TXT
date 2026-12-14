@@ -1,0 +1,9 @@
+1. ++i i++ (differ with statements i++ we do out logic with i then increment it in memory--- ++i we increment then we do our logic  )
+(doesnt matter inside loops or alone)
+        2. java compiles to classes then to byte code
+        3. printnextline -- prints then starts the next line for next output (doesnt print on new line)
+        4. (read questions slowly and trace the code)
+        5. you can use multiple variables that depend on other variable being changed) (very important trace carfully think of scope)
+        6. anything you can do in a for loop you can do in a while loop ( but stick to whats best and more readable)
+        7. check the sequence of the code
+        8. continue skip all under current iteration  and break exists the loop

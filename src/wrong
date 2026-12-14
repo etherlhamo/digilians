@@ -1,0 +1,78 @@
+What is printed by this code? (The symbol / represents a new line.)
+
+System.out.print("A");
+System.out.println("B");
+System.out.print("C");
+Question 16Select one:
+
+A.
+A / B / C
+
+
+B.
+A / BC
+
+
+C.
+AB / C
+
+
+D.
+ABC
+
+print does not add a newline; println adds one after B.
+
+The correct answer is: AB / C
+------------------
+What is printed by this code?
+ (x++ * ++s)
+int x = 4;
+int a = x++;
+int b = ++x;
+System.out.println(a + ", " + b);
+Question 10Select one:
+
+A.
+6, 6
+
+
+B.
+4, 6
+
+
+C.
+5, 5
+
+
+D.
+4, 5
+
+Feedback
+x++ returns the old value 4 and increments x to 5. ++x increments x to 6 before returning it.
+
+The correct answer is: 4, 6
+------------
+Which file does the Java compiler (javac) normally produce from Main.java?
+
+Question 2Select one:
+
+A.
+Main.exe
+
+
+B.
+Main.class
+
+
+C.
+Main.txt
+
+
+D.
+Main.jar
+
+Feedback
+javac compiles Java source into bytecode stored in a .class file.
+
+The correct answer is: Main.class
+----------------

@@ -1,4 +1,4 @@
-package secondassigment;
+package sedondassigment;
 
 import java.util.Scanner;
 
