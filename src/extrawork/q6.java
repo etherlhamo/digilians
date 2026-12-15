@@ -9,7 +9,7 @@ public class q6 {
             System.out.println("positive num");
         } else if (num == 0) {
             System.out.println("the num is 0");
-        } else if (num < 0) {
+        } else   {
             System.out.println("negative num");
 
 

@@ -21,8 +21,12 @@ public class arrays {
 //        }
 //    }
 //        System.out.println("sum " +  );
-        int[] arr = new int[6];
-
+        int[] arr = new int[6];// 0 0 0 0 0 0
+        int first = 10;
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = first;
+            first += 2;
+        }
         for (int i = 10; i <= 20; i++) {
             if (i % 2 == 0) {
                 for (int x = 0; x < arr.length; x++) {
@@ -34,8 +38,9 @@ public class arrays {
             }
 
         }
-        for (int s = 0; s<= arr.length-1;s++){
-            System.out.println(arr[s]);}
+        for (int s = 0; s <= arr.length - 1; s++) {
+            System.out.println(arr[s]);
+        }
     }
 }
 
