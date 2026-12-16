@@ -1,4 +1,4 @@
-package studysession;
+package fourthassigment;
 
 public class special_ass {
     public  void idk (int i,int j){
@@ -6,7 +6,7 @@ public class special_ass {
 //print from 1 to 10
         for ( i=i;i<=j;i++){
             System.out.println(i);
-
+///  prints from i to j
         }
     };
     public static void add (int num1,int num2){
