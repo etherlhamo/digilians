@@ -6,17 +6,15 @@ public class Main {
         boolean finished = false;
 
             Bank ahmed = new Bank(1001,"ahmed",5000);
-            ahmed.checkbalane();
-            Scanner input = new Scanner(System.in);
+        System.out.println(ahmed.checkbalane());            Scanner input = new Scanner(System.in);
             System.out.println("enter the amount of money you wana add");
             double money_in = input.nextDouble();
             ahmed.deposite(money_in);
-            ahmed.checkbalane();
+        System.out.println(ahmed.checkbalane());
             System.out.println("enter the amount of money you wana withdraw");
             double money_out = input.nextDouble();
             ahmed.witrhdraw(money_out);
-            ahmed.checkbalane();
-
+        System.out.println(ahmed.checkbalane());
 
 
     }

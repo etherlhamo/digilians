@@ -1,29 +1,43 @@
 package BankTask;
 
-public class Bank {double accountNumber;
+public class Bank {
     int accnumber;
     String Holder;
-    double balance;
+   private double balance;
 
 
 
     public Bank(int aaccnumber,String Holder,double balance){
         this.accnumber=aaccnumber;
         this.Holder=Holder;
-        this.balance=balance;
+        setBalance(balance);
 
     }
-    public void checkbalane(){
-        System.out.println("you have " + balance + "$");
+    public double checkbalane(){
+        return  this.balance;
     }
-    public void deposite(double money){
-        balance+= money;
+    public void deposite(double balance){
+        if (balance >= 100000){
+            System.out.println("cant depostie this much");
+        } else if (balance<0) {
+            System.out.println("cant deposite negative");
+        }
+        else this.balance += balance;
     }
-    public void  witrhdraw(double money){
+    public void  witrhdraw(double balance){
 
-        if (balance<money){
+        if (this.balance< balance){
             System.out.println("not enough funds");
 
-        }   else balance-= money;
+        }   else this.balance-= balance;
+
     }
+    public void setBalance(double balance){
+        if (balance <= 0) {
+
+                System.out.println("balance cant be negative or 0");
+
+        }
+        else this.balance = balance;
+}
 }
