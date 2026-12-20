@@ -13,7 +13,7 @@ public class Betterbank {
         String accname = input.nextLine();
 
         System.out.println("chose starting balance");
-        int balance = input.nextInt();
+        double balance = input.nextInt();
         Bank ahmed = new Bank(accnum, accname, balance);
 
 
@@ -30,7 +30,7 @@ public class Betterbank {
                         break;
                     }
                     if (money_out < ahmed.checkbalane()) {
-                        ahmed.witrhdraw(money_out);
+                        ahmed.witrhdraw(ahmed.checkbalane(),money_out);
                         System.out.println("you have " + ahmed.checkbalane() + " $");
                         System.out.println("type 1 to continue and 2 to finish");
                         int choice2 = input.nextInt();

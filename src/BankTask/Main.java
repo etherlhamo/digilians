@@ -13,7 +13,7 @@ public class Main {
         System.out.println(ahmed.checkbalane());
             System.out.println("enter the amount of money you wana withdraw");
             double money_out = input.nextDouble();
-            ahmed.witrhdraw(money_out);
+            ahmed.witrhdraw(ahmed.checkbalane(), money_out);
         System.out.println(ahmed.checkbalane());
 
 

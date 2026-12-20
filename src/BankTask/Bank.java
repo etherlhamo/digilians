@@ -1,17 +1,21 @@
 package BankTask;
 
 public class Bank {
-    int accnumber;
-    String Holder;
+    private int  aaccnumber;
+    private String Holder;
    private double balance;
 
-
-
     public Bank(int aaccnumber,String Holder,double balance){
-        this.accnumber=aaccnumber;
-        this.Holder=Holder;
+        setaccnum(aaccnumber);
+        setHolder(Holder);
         setBalance(balance);
 
+    }
+    public void  setaccnum(int aaccnumber){
+        this.aaccnumber = aaccnumber;
+    }
+    public void  setHolder(String Holder){
+        this.Holder = Holder;
     }
     public double checkbalane(){
         return  this.balance;
@@ -24,12 +28,16 @@ public class Bank {
         }
         else this.balance += balance;
     }
-    public void  witrhdraw(double balance){
+    public void  witrhdraw(double balance, double money_out){
 
         if (this.balance< balance){
             System.out.println("not enough funds");
 
-        }   else this.balance-= balance;
+        } else if (money_out >= 100000) {
+            System.out.println("cant withdraw this much");
+        }
+        else this.balance -= money_out;
+
 
     }
     public void setBalance(double balance){
