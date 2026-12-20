@@ -1,12 +1,12 @@
 package fourthassigment;
-
+// i printed inside each method either with return or no return to show the outcome just by calling the method
 public class special_ass {
     public  void idk (int i,int j){
 
 //print from 1 to 10
         for ( i=i;i<=j;i++){
             System.out.println(i);
-///  prints from i to j
+//  prints from i to j
         }
     };
     public static void add (int num1,int num2){
@@ -50,18 +50,21 @@ public class special_ass {
 
 
     public static void main(String[] args) {
+       // first object for the counting from i to j method
          special_ass ok = new special_ass();
-         ok.idk(1,5);
+         ok.idk(1,10);
         System.out.println();
          add(1,2);
         System.out.println();
          multiply(1,2);
         System.out.println();
+        // arr for the array sum method
          double [] arr = {1.5,2.6,7.5};
          sum(arr);
         System.out.println();
          even_or_odd(2);
         System.out.println();
+        //object for the sum of even numbers between x and y method
          special_ass last = new special_ass();
          last.long_one(1,20);
     }

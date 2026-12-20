@@ -7,3 +7,7 @@
         6. anything you can do in a for loop you can do in a while loop ( but stick to whats best and more readable)
         7. check the sequence of the code
         8. continue skip all under current iteration  and break exists the loop
+        9. static in class makes any change in this artb affect every other object (better to change by calling the class)
+        10. this refers to the data in the class we use it with the constructer to pass incoming values to this object class data
+        11. constructers can call other constructers depnding on parm count (when called it will execute other const code watchout for recursions)
+        12.methods can take parm for outside values and you can pass other created values to constructers
