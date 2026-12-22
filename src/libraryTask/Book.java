@@ -1,31 +1,70 @@
 package libraryTask;
 
 public class Book {
-    String title;
-    double price;
-    boolean available;
-    public Book(String title, double price, boolean available  ){
-        this.title = title;
-        setprice(price);
+     private String title;
+     private double price;
+     private boolean available;
+
+
+    public Book(String title, int price, boolean available) {
+        setname(title);
+        setPrice(price);
         this.available = available;
     }
-    public String gettitle( ){
+
+    private String gettitle() {
         return this.title;
     }
-    public  double getprice( ){
+
+    private double getprice() {
         return this.price;
     }
-    public  boolean isavailable(){
+
+    private boolean isavailable() {
         return this.available;
     }
- public void setprice(double price){
-        this.price = price;
 
- }
-    public void setTitle(String title){
+    private  void  setPrice(int price){
+        if (price<0){
+            System.out.println("price cant be negative");
 
+        }
+        else {this.price = price;}
     }
-    public void setAvailable(){
+    private  void  setname(String title){
+        if (title.isEmpty()){
+            System.out.println("must contain title");
 
+        }
+        else {this.title = title;}
+    }
+
+
+
+
+    public void borrowbook(){
+        if (this.available == true){
+            this.available = false;
+            System.out.println(this.title + " is  borrowed");
+
+        }
+        else System.out.println("already borrowed");
+    }
+    public void returnbook(){
+        if (this.available == false){
+           this.available = true;
+            System.out.println("book returned");
+        }
+        else {
+            System.out.println("book is already available");
+
+        }
+    }
+    public void display(){
+
+        if (this.available){
+            System.out.println("book is available "+"name is "+ this.title+  " price = "+this.price + "EGP" + " ");
+        }
+        else System.out.println("book isn't available " +"name is "+ this.title+  " price = "+this.price + "EGP" + " " );
     }
 }

@@ -20,6 +20,7 @@ public class Bank {
     public double checkbalane(){
         return  this.balance;
     }
+
     public void deposite(double balance){
         if (balance >= 100000){
             System.out.println("cant depostie this much");
@@ -30,17 +31,21 @@ public class Bank {
     }
     public void  witrhdraw(double balance, double money_out){
 
-        if (this.balance< balance){
+        if (this.balance< money_out){
             System.out.println("not enough funds");
 
-        } else if (money_out >= 100000) {
+        } else if (money_out <= 100000 && money_out >= balance &&  money_out > 0) {
+            this.balance -= money_out;
+
+        }
+        else if(money_out <= 100000){
             System.out.println("cant withdraw this much");
         }
-        else this.balance -= money_out;
+        else System.out.println("cant withdraw");
 
 
     }
-    public void setBalance(double balance){
+    private void setBalance(double balance){
         if (balance <= 0) {
 
                 System.out.println("balance cant be negative or 0");

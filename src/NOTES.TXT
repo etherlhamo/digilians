@@ -9,5 +9,9 @@
         8. continue skip all under current iteration  and break exists the loop
         9. static in class makes any change in this artb affect every other object (better to change by calling the class)
         10. this refers to the data in the class we use it with the constructer to pass incoming values to this object class data
-        11. constructers can call other constructers depnding on parm count (when called it will execute other const code watchout for recursions)
+        11. constructers can call other constructers (overloading)depnding on parm count (when called it will execute other const code watchout for recursions)
         12.methods can take parm for outside values and you can pass other created values to constructers
+        13.overriding is same method header with different output depnding in which class the method is in
+        14.overloading is same method with diff parmters (typs or count or order)
+        15. super. calls parent methhods super() calls parent constructor this. calls this obj methods this() calls this obj constructer
+
