@@ -1,26 +1,27 @@
 package fifthAssigment;
 
 public class Wallet {
-//
-    private  int balance=100 ;
+    private int balance = 100;
 
-public boolean Withdraw(int amount){
-    if (amount>0 && amount < this.balance){
-        balance -= amount;
-        return true;
+    public int getBalance() {
+        return balance;
     }
-    else return false;
-}
-public boolean Deposit(int amount){
-    if (amount>0){
-        balance+= amount;
-        return true;
+
+    public boolean deposit(int amount) {
+        if (amount > 0) {
+            balance += amount;
+            return true;
+        }
+        return false;
     }
-    else return false;
+
+    public boolean withdraw(int amount) {
+        if (amount > 0 && amount <= balance) {
+            balance -= amount;
+            return true;
+        }
+        return false;
+    }
 }
 
-public  void  getbalance(){
-    System.out.println(balance + " EGP");
-}
-}
 

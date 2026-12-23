@@ -1,15 +1,16 @@
 package fifthAssigment;
 
-public class Car extends Vehicle{
-   int door;
+public class Car extends Vehicle {
+    int door;
 
-    Car(String brand,int door) {
+    Car(String brand, int door) {
         super(brand);
         this.door = door;
 
     }
-    public void displayInfo(){
+
+    public void displayInfo() {
         super.displayInfo();
-        System.out.println("Doors: "+door);
+        System.out.println("Doors: " + door);
     }
 }
