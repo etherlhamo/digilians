@@ -21,10 +21,14 @@ public class Main {
 
         // end of q2
         //-------------------------------------------------
+
+
+
         Car car = new Car("Toyota", 4);
         Bicycle bicycle = new Bicycle("Giant", 7);
         car.displayInfo();
         bicycle.displayInfo();
+
 
 
 
