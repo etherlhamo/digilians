@@ -1,8 +1,7 @@
 package sixthAssigment;
 
- class Television implements Switchable {
+class Fan implements Switchable {
     @Override
     public void turnOn() {
-        System.out.println("Television is on");
-    }
+        System.out.println("Fan is on");}
 }
