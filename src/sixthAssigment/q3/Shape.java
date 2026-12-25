@@ -1,4 +1,4 @@
-package sixthAssigment;
+package sixthAssigment.q3;
 
 public abstract class Shape {
     private String name;

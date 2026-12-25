@@ -1,4 +1,4 @@
-package sixthAssigment;
+package sixthAssigment.q3;
 
 public class Rectangle extends Shape {
     private int width;

@@ -1,4 +1,4 @@
-package sixthAssigment;
+package sixthAssigment.q2;
 
 public class EmailNotification extends Notification {
     @Override

@@ -1,4 +1,4 @@
-package sixthAssigment;
+package sixthAssigment.q1;
 
 public class OrderCalculator {
     public int total(int price, int quantity) {

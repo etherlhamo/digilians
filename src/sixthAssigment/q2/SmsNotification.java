@@ -1,4 +1,4 @@
-package sixthAssigment;
+package sixthAssigment.q2;
 
 public class SmsNotification extends Notification {
     @Override
