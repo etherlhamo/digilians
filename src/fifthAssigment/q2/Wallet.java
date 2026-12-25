@@ -1,4 +1,4 @@
-package fifthAssigment;
+package fifthAssigment.q2;
 
 public class Wallet {
     private int balance = 100;

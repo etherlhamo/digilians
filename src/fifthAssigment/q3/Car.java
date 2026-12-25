@@ -1,4 +1,4 @@
-package fifthAssigment;
+package fifthAssigment.q3;
 
 public class Car extends Vehicle {
     int door;
@@ -8,7 +8,7 @@ public class Car extends Vehicle {
         this.door = door;
 
     }
-
+@Override
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Doors: " + door);

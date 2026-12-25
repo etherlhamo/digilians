@@ -1,4 +1,4 @@
-package fifthAssigment;
+package fifthAssigment.q1;
 
 public class MovieTicket {
     String movieName;
@@ -18,7 +18,7 @@ public class MovieTicket {
     }
 
     public void displayInfo() {
-        // can also do this   int result = calculateTotal(ticketPrice,quantity);
+
         System.out.println(movieName + ": " + calculateTotal() + " EGP");
     }
 }

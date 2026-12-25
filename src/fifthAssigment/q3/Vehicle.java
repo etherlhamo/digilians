@@ -1,4 +1,4 @@
-package fifthAssigment;
+package fifthAssigment.q3;
 
 public class Vehicle {
     private String brand;

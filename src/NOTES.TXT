@@ -15,3 +15,24 @@
         14.overloading is same method with diff parmters (typs or count or order)
         15. super. calls parent methhods super() calls parent constructor this. calls this obj methods this() calls this obj constructer
 
+super can be used to call static methods of the parent class.
+// super is tied to instance (object)
+b) False
+
+9.	Constructors of the superclass are inherited by the subclass.
+a) True  (with super in same class)
+b) False >---  constructor not inherited
+Subclasses can access protected members of the superclass even if they are in a different package.
+a) True ?(maybe only through inhertance)
+b) False
+Methods that are final or static can be inherited by a subclass.
+a) True yes bot not modified?
+b) False
+
+17.	Fields marked private cannot be inherited or accessed in the subclass.
+a) True idk (with getters and setters maybe)
+b) False
+12.	The overriding method in the subclass must have the same name, return type, and parameters as the superclass method.
+a) True
+
+
