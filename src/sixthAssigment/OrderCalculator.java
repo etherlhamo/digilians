@@ -1,15 +1,11 @@
 package sixthAssigment;
 
 public class OrderCalculator {
-    int price;
-    int quantity;
-    int total = price *quantity;
-    int deliveryFee;
-
-
-    public setprice(int price){
-        this.price = price;
+    public int total(int price, int quantity) {
+        return price * quantity;
     }
 
-
+    public int total(int price, int quantity, int deliveryFee) {
+        return price * quantity + deliveryFee;
+    }
 }
