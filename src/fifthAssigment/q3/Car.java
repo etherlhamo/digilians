@@ -1,7 +1,7 @@
 package fifthAssigment.q3;
 
 public class Car extends Vehicle {
-    int door;
+    private int door;
 
     Car(String brand, int door) {
         super(brand);

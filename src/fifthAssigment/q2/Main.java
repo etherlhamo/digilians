@@ -1,7 +1,7 @@
 package fifthAssigment.q2;
 
 public class Main {
-    static void main() {
+    public static void main(String[] args) {
         Wallet wallet = new Wallet();
         System.out.println("Deposit 50: " + wallet.deposit(50));
         System.out.println("Withdraw 30: " + wallet.withdraw(30));
