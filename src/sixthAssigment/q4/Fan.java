@@ -1,6 +1,6 @@
 package sixthAssigment.q4;
 
-import sixthAssigment.Switchable;
+
 
 class Fan implements Switchable {
     @Override
